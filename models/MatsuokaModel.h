@@ -55,6 +55,11 @@ class MatsuokaModel : public NeuronBase<Precision> {
   enum variable { x, v, n_variables };
   enum parameter { beta, t1, t2, c, n_parameters };
 
+  static constexpr std::vector<std::string> ParamNames()
+	{
+    return std::vector<std::string> {"beta", "t1", "t2", "c"};
+	}
+
   void eval(const Precision* const vars, Precision* const params,
             Precision* const incs) const {
     incs[x] = (-vars[x] - params[beta] * vars[v] + SYNAPTIC_INPUT + params[c]) /

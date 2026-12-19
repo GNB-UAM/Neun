@@ -64,6 +64,10 @@ class FerdoMapModel {
     gammae,
     n_parameters
   };
+  static constexpr std::vector<std::string> ParamNames()
+	{
+    return std::vector<std::string> {"alpha", "mu", "sigma", "betae", "sigmae", "lambda", "gammae"};
+	}
 
  protected:
   Precision m_variables[n_variables];

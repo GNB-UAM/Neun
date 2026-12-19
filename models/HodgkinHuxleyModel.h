@@ -59,6 +59,12 @@ public:
 	enum variable {v, h, m, n, n_variables};
 	enum parameter {cm, vna, vk, vl, gna, gk, gl, n_parameters};
 
+	static constexpr std::vector<std::string> ParamNames()
+	{
+		return std::vector<std::string> {"cm", "vna", "vk", "vl", "gna", "gk", "gl"};
+	}
+
+
 protected:
 
 	Precision alpha_h(Precision v) const

@@ -50,6 +50,11 @@ class SimpleOscillatorModel {
   enum variable { x, y, n_variables };
   enum parameter { a, m, x0, A, n_parameters };
 
+  static constexpr std::vector<std::string> ParamNames()
+	{
+    return std::vector<std::string> {"a", "m", "x0", "A"};
+	}
+
  public:
 
   void eval(const Precision *const vars, Precision *const incs) const {

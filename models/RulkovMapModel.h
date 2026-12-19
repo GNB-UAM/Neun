@@ -52,6 +52,11 @@ public:
 	enum variable {x, y, n_variables};
 	enum parameter {alpha, mu, sigma, betae, sigmae, n_parameters};
 
+  	static constexpr std::vector<std::string> ParamNames()
+	{
+    	return std::vector<std::string> {"alpha", "mu", "sigma", "betae", "sigmae"};
+	}
+
 protected:
 
 	Precision f(Precision _alpha, Precision x, Precision y) const

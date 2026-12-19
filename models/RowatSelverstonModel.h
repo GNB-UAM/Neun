@@ -56,6 +56,11 @@ class RowatSelverstonModel {
   enum variable { v = 0, q = 1, n_variables };
   enum parameter { tm, sf, ts, ss, af, es, n_parameters };
 
+  static constexpr std::vector<std::string> ParamNames()
+	{
+    return std::vector<std::string> {"tm", "sf", "ts", "ss", "af", "es"};
+	}
+
  public:
   void eval(const Precision *const vars, Precision *const incs) const {
     incs[v] = -(vars[v] -
