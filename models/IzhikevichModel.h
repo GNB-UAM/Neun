@@ -52,6 +52,11 @@ class IzhikevichModel : public NeuronBase<Precision> {
   enum variable { v, u, n_variables };
   enum parameter { a, b, c, d, threshold, n_parameters };
 
+  static constexpr std::vector<std::string> ParamNames()
+	{
+    return std::vector<std::string> {"a", "b", "c", "d", "threshold"};
+	}
+
  public:
   void eval(const Precision *const vars, Precision *const params,
             Precision *const incs) const {

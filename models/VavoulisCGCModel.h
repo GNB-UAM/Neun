@@ -71,6 +71,24 @@ public:
 					Inat, Inap, Ia, Id, Ilva, Ihva,
 					n_parameters};
 
+	static constexpr std::vector<std::string> ParamNames()
+	{
+			return std::vector<std::string> {"cm", "vna", "vk", "vca",
+							"Gnat", "Gnap", "Ga, Gd", "Glva", "Ghva",
+							"vh_h", "vs_h", "tau0_h", "delta_h",
+							"vh_r", "vs_r", "tau0_r", "delta_r",
+							"vh_a", "vs_a", "tau0_a", "delta_a",
+							"vh_b", "vs_b", "tau0_b", "delta_b",
+							"vh_n", "vs_n", "tau0_n", "delta_n",
+							"vh_e", "vs_e", "tau0_e", "delta_e",
+							"vh_f", "vs_f", "tau0_f", "delta_f",
+							"Vh_m", "Vs_m",
+							"Vh_c", "Vs_c", "Vh_d", "Vs_d",
+							"dv",
+							"Inat", "Inap", "Ia", "Id", "Ilva", "Ihva"
+						};
+	}
+
 protected:
 
 	Precision x_inf(Precision v, Precision vh, Precision vs) const
