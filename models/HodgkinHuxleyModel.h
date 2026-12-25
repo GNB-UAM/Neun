@@ -38,6 +38,8 @@ $Id: HodgkinHuxleyModel.h 184 2007-06-04 11:26:12Z elferdo $
 
 #include <cmath>
 #include "NeuronBase.h"
+#include <vector>
+#include <string>
 
 /**
  * (Hodgkin and Huxley, 1952)
@@ -59,7 +61,7 @@ public:
 	enum variable {v, h, m, n, n_variables};
 	enum parameter {cm, vna, vk, vl, gna, gk, gl, n_parameters};
 
-	static constexpr std::vector<std::string> ParamNames()
+	static std::vector<std::string> ParamNames()
 	{
 		return std::vector<std::string> {"cm", "vna", "vk", "vl", "gna", "gk", "gl"};
 	}

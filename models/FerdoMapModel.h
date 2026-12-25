@@ -38,6 +38,8 @@ $Id: FerdoMapModel.h 184 2007-06-04 11:26:12Z elferdo $
 #include <algorithm>
 #include <cmath>
 #include <type_traits>
+#include <vector>
+#include <string>
 
 /** (Ferdo, 2007)
  * alpha = 3
@@ -64,7 +66,7 @@ class FerdoMapModel {
     gammae,
     n_parameters
   };
-  static constexpr std::vector<std::string> ParamNames()
+  static std::vector<std::string> ParamNames()
 	{
     return std::vector<std::string> {"alpha", "mu", "sigma", "betae", "sigmae", "lambda", "gammae"};
 	}

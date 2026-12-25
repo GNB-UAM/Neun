@@ -37,6 +37,8 @@ $Id: VavoulisCGCModel.h 184 2007-06-04 11:26:12Z elferdo $
 
 #include <cmath>
 #include "NeuronBase.h"
+#include <vector>
+#include <string>
 
 /**
  * (Hodgkin and Huxley, 1952)
@@ -71,7 +73,7 @@ public:
 					Inat, Inap, Ia, Id, Ilva, Ihva,
 					n_parameters};
 
-	static constexpr std::vector<std::string> ParamNames()
+	static std::vector<std::string> ParamNames()
 	{
 			return std::vector<std::string> {"cm", "vna", "vk", "vca",
 							"Gnat", "Gnap", "Ga, Gd", "Glva", "Ghva",

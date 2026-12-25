@@ -37,6 +37,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <algorithm>
 #include <cmath>
 #include <type_traits>
+#include <vector>
+#include <string>
 
 /**
  */
@@ -50,7 +52,7 @@ class SimpleOscillatorModel {
   enum variable { x, y, n_variables };
   enum parameter { a, m, x0, A, n_parameters };
 
-  static constexpr std::vector<std::string> ParamNames()
+  static std::vector<std::string> ParamNames()
 	{
     return std::vector<std::string> {"a", "m", "x0", "A"};
 	}

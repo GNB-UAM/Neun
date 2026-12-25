@@ -37,6 +37,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <algorithm>
 #include <cmath>
 #include <type_traits>
+#include <vector>
+#include <string>
 
 /** (Rowat and Selverston, 1997)
  * tm = 1
@@ -56,7 +58,7 @@ class RowatSelverstonModel {
   enum variable { v = 0, q = 1, n_variables };
   enum parameter { tm, sf, ts, ss, af, es, n_parameters };
 
-  static constexpr std::vector<std::string> ParamNames()
+  static std::vector<std::string> ParamNames()
 	{
     return std::vector<std::string> {"tm", "sf", "ts", "ss", "af", "es"};
 	}

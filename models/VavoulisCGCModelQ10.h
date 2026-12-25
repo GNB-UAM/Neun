@@ -37,6 +37,7 @@ $Id: VavoulisCGCModelQ10.h 184 2007-06-04 11:26:12Z elferdo $
 
 #include <cmath>
 #include "NeuronBase.h"
+#include <vector>
 #include <string>
 
 /**
@@ -74,12 +75,12 @@ public:
 					Inat, Inap, Ia, Id, Ilva, Ihva,
 					n_parameters};
 
-	static constexpr std::vector<std::string> VarNames()
+	static std::vector<std::string> VarNames()
 	{
 		return std::vector<std::string> {"v", "h", "r", "a", "b", "n", "e", "f"};
 	}
 
-	static constexpr std::vector<std::string> ParamNames()
+	static std::vector<std::string> ParamNames()
 	{
 			return std::vector<std::string> {"t_scale", "diff_T", "cm", "gamma_T",
 						"vna", "vk", "vca",

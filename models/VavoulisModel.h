@@ -37,6 +37,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 #include <cmath>
 #include "NeuronBase.h"
+#include <vector>
+#include <string>
 
 template <typename Precision>
 class VavoulisModel : public NeuronBase<Precision> {
@@ -49,12 +51,12 @@ class VavoulisModel : public NeuronBase<Precision> {
   enum type {so, n1m, n2v, n3t, n_types};
   // clang-format on
 
-  static constexpr std::vector<std::string> ParamNames()
+  static std::vector<std::string> ParamNames()
 	{
     return std::vector<std::string> {"tau_p", "tau_q", "g_eca", "g_ecs"};
 	}
 
-  static constexpr std::vector<std::string> TypeNames()
+  static std::vector<std::string> TypeNames()
 	{
     return std::vector<std::string> {"so", "n1m", "n2v", "n3t"};
 	}

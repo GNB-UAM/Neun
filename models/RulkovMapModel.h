@@ -36,6 +36,8 @@ $Id: RulkovMapModel.h 184 2007-06-04 11:26:12Z elferdo $
 #define RULKOVMAPMODEL_H_
 
 #include "NeuronBase.h"
+#include <vector>
+#include <string>
 
 /** (Nikolai F. Rulkov, 2002)
  * alpha = 3
@@ -52,7 +54,7 @@ public:
 	enum variable {x, y, n_variables};
 	enum parameter {alpha, mu, sigma, betae, sigmae, n_parameters};
 
-  	static constexpr std::vector<std::string> ParamNames()
+  	static std::vector<std::string> ParamNames()
 	{
     	return std::vector<std::string> {"alpha", "mu", "sigma", "betae", "sigmae"};
 	}

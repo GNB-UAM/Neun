@@ -38,6 +38,8 @@ $Id: MatsuokaModel.h 443 2010-03-04 01:17:25Z elferdo $
 #include <cmath>
 
 #include "NeuronBase.h"
+#include <vector>
+#include <string>
 
 /** (Matsuoka, 1985)
  *
@@ -55,7 +57,7 @@ class MatsuokaModel : public NeuronBase<Precision> {
   enum variable { x, v, n_variables };
   enum parameter { beta, t1, t2, c, n_parameters };
 
-  static constexpr std::vector<std::string> ParamNames()
+  static std::vector<std::string> ParamNames()
 	{
     return std::vector<std::string> {"beta", "t1", "t2", "c"};
 	}
